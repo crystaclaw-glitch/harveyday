@@ -61,3 +61,7 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Cormoran
 .slide[data-i="0"] .ser{font-size:clamp(17px,5vw,22px)}
 .slide[data-i="0"] .dg:nth-of-type(2){top:3%!important;right:4%!important}
 .slide[data-i="0"] .dg:nth-of-type(3){bottom:14%!important;left:8%!important}
+
+/* slide 7 - foto auto crop biar rapi */
+.pf{position:relative;overflow:hidden;aspect-ratio:4/5;width:min(100%,17dvh);max-height:none}
+.pf img{position:absolute;top:6px;left:6px;width:calc(100% - 12px);height:calc(100% - 12px)}
